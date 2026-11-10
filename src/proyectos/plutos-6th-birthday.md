@@ -1,6 +1,6 @@
 ---
 seccion: [audio]
-titulo: "Pluto"
+titulo: "Pluto’s 6th birthday"
 anio: 2025
 categoria: sound-design
 orden: 1

@@ -431,6 +431,14 @@
     "ancho": 1400,
     "alto": 1400
   },
+  "miss-espacial-2027/portada": {
+    "anchos": [
+      600,
+      1072
+    ],
+    "ancho": 1072,
+    "alto": 804
+  },
   "musica-de-baile-para-amansar-a-las-fieras/01": {
     "anchos": [
       600,
