@@ -11,4 +11,5 @@ galeria:
     ancho: 60%
 datos:
   - "Citrus rug, designed for GAN at Jorge Garaje studio and presented at Milan’s Salone del Mobile"
+oculto: true
 ---

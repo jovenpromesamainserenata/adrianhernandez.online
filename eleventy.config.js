@@ -63,8 +63,10 @@ module.exports = function (eleventyConfig) {
   // página por sección (`pagination` en proyectos.11tydata.json), cada una con su propia dirección
   // y solo con su material y sus créditos: /audio/cocky/ la música y /image/cocky/ la imagen
   // (Adrián, 21/09/2026). Cada página se filtra por la sección que le toca, `seccionActual`.
+  // Con `oculto: true` el proyecto sale de los listados y de las flechas, pero su página sigue
+  // existiendo por si se quiere mandar el enlace (Adrián, 12/12/2026).
   const proyectos = (api, seccion) =>
-    api.getFilteredByGlob("src/proyectos/*.md").filter((p) => p.data.seccionActual === seccion);
+    api.getFilteredByGlob("src/proyectos/*.md").filter((p) => p.data.seccionActual === seccion && !p.data.oculto);
 
   eleventyConfig.addCollection("soundDesign", (api) =>
     ordenar(proyectos(api, "audio").filter((p) => incluye(p.data.categoria, "sound-design")), "audio")

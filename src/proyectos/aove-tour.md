@@ -14,4 +14,5 @@ galeria:
   - aove-tour/06
 datos:
   - "Brand identity, poster, and merch design for Samantha Hudson’s AOVE tour"
+oculto: true
 ---
